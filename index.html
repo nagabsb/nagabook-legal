@@ -4,93 +4,137 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kebijakan Privasi — Nagabook</title>
+<meta name="description" content="Kebijakan Privasi Nagabook: data apa yang diakses melalui Google API, bagaimana dilindungi, berapa lama disimpan, dan cara menghapusnya.">
 <style>
-:root{--ink:#141018;--paper:#fbfaf7;--muted:#5a5a66;--accent:#2f6fd8}
+:root{--ink:#141018;--paper:#fbfaf7;--muted:#5a5a66;--accent:#2f6fd8;--line:#e2e0da}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:48px 24px 96px}
-header{border-bottom:2px solid var(--ink);padding-bottom:24px;margin-bottom:36px}
-h1{font-size:34px;line-height:1.2;margin:0 0 8px}
-.sub{color:var(--muted);font-size:14px}
-h2{font-size:21px;margin:36px 0 10px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+.wrap{max-width:800px;margin:0 auto;padding:52px 24px 96px}
+header{border-bottom:2px solid var(--ink);padding-bottom:26px;margin-bottom:34px}
+h1{font-size:36px;line-height:1.15;margin:0 0 10px}
+.sub{color:var(--muted);font-size:15px}
+h2{font-size:22px;margin:40px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 8px}
 p,li{color:#23222a}
 ul{padding-left:22px}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th,td{border:1px solid #ddd;padding:10px 12px;text-align:left;vertical-align:top}
-th{background:#f2f1ee}
-code{background:#f2f1ee;padding:2px 6px;border-radius:4px;font-size:14px}
-footer{margin-top:56px;padding-top:24px;border-top:1px solid #ddd;color:var(--muted);font-size:14px}
+li{margin:7px 0}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
+th,td{border:1px solid #ddd;padding:11px 13px;text-align:left;vertical-align:top}
+th{background:#f2f1ee;font-weight:700}
 a{color:var(--accent)}
+footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+nav{margin-bottom:26px;font-size:14px}
+nav a{margin-right:16px}
 </style>
 </head>
 <body>
 <div class="wrap">
+
+<nav>
+  <a href="/nagabook-legal/app.html">Tentang Aplikasi</a>
+  <a href="/nagabook-legal/">Kebijakan Privasi</a>
+  <a href="/nagabook-legal/terms.html">Ketentuan Layanan</a>
+</nav>
+
 <header>
   <h1>Kebijakan Privasi</h1>
   <div class="sub">Nagabook · Terakhir diperbarui: 10 Desember 2026</div>
 </header>
 
-<p>Kebijakan ini menjelaskan data apa yang kami akses, kenapa, dan bagaimana kami menyimpannya ketika Anda memakai layanan Nagabook — termasuk situs <strong>nagabook.store</strong>, akun Instagram kami, dan alat internal yang kami pakai untuk mengelola konten.</p>
+<p>Kebijakan Privasi ini menjelaskan bagaimana <strong>Nagabook</strong> mengakses, menggunakan, menyimpan, melindungi, dan menghapus data — termasuk data yang diperoleh melalui Google API dan Meta API. Kebijakan ini berlaku untuk aplikasi internal Nagabook dan situs nagabook.store.</p>
 
-<h2>1. Siapa kami</h2>
-<p>Nagabook adalah penyedia produk digital dan konten edukasi (SOP usaha, template, panduan relationship) yang berbasis di Indonesia.</p>
-<p>Kontak: <a href="mailto:admin@nagabook.store">admin@nagabook.store</a></p>
+<h2>1. Identitas pengelola</h2>
+<p>Nagabook adalah usaha yang menjual produk digital di Indonesia: template SOP usaha, spreadsheet kalkulator bisnis, dan panduan edukasi.</p>
+<p>Penanggung jawab data: <a href="mailto:admin@nagabook.store">admin@nagabook.store</a></p>
 
-<h2>2. Data yang kami akses</h2>
-
-<p>Kami memakai Google API dan Meta API untuk mengelola konten dan penjualan kami sendiri. Data yang diakses terbatas pada akun milik kami:</p>
+<h2>2. Data Google yang diakses</h2>
+<p>Aplikasi Nagabook terhubung ke akun Google milik Nagabook sendiri. Aplikasi tidak mengakses akun Google milik pengguna lain, pelanggan, atau pihak ketiga mana pun.</p>
 
 <table>
-<tr><th>Layanan</th><th>Data yang diakses</th><th>Tujuan</th></tr>
-<tr><td>Google Drive</td><td>File dan folder milik akun Nagabook</td><td>Menyimpan dan membagikan produk digital yang dibeli pelanggan</td></tr>
-<tr><td>Google Sheets</td><td>Spreadsheet internal Nagabook</td><td>Pencatatan konten dan laporan penjualan</td></tr>
-<tr><td>Google Docs</td><td>Dokumen internal Nagabook</td><td>Penyusunan naskah dan materi produk</td></tr>
-<tr><td>Instagram (Meta Graph API)</td><td>Akun Instagram Nagabook: profil, media, komentar, insight</td><td>Mempublikasikan konten dan membaca statistik akun sendiri</td></tr>
+<tr><th>Layanan Google</th><th>Data yang diakses</th><th>Tujuan</th></tr>
+<tr><td>Google Drive</td><td>File dan folder yang dibuat atau dibuka oleh aplikasi</td><td>Menyimpan file produk digital dan membagikan tautan unduhan kepada pembeli yang sah</td></tr>
+<tr><td>Google Sheets</td><td>Spreadsheet internal Nagabook</td><td>Mencatat data penjualan dan laporan internal</td></tr>
+<tr><td>Google Docs</td><td>Dokumen internal Nagabook</td><td>Menyusun naskah produk dan materi edukasi</td></tr>
 </table>
 
-<h2>3. Data pelanggan</h2>
-<p>Saat Anda membeli produk kami, kami menerima:</p>
+<h3>Data yang tidak diakses</h3>
 <ul>
-  <li>Nama dan alamat email yang Anda isi di halaman checkout</li>
-  <li>Nomor WhatsApp (jika Anda memberikannya)</li>
-  <li>Riwayat pembelian dan tautan unduhan</li>
-</ul>
-<p>Data ini dipakai untuk mengirim produk yang Anda beli, memberi bantuan, dan mengirim informasi produk baru apabila Anda menyetujuinya. Kami <strong>tidak</strong> menjual atau membagikan data pelanggan ke pihak ketiga.</p>
-
-<h2>4. Data yang tidak kami ambil</h2>
-<ul>
-  <li>Kami tidak membaca email pribadi orang lain.</li>
-  <li>Kami tidak mengakses akun Google atau Instagram milik pelanggan.</li>
-  <li>Kami tidak menyimpan nomor kartu atau data pembayaran — pembayaran diproses oleh penyedia pembayaran (Scalev, Midtrans, atau bank terkait).</li>
+  <li>Email pribadi (Gmail) pengguna lain</li>
+  <li>Kontak, kalender, atau foto milik pengguna lain</li>
+  <li>Akun Google mana pun selain akun Nagabook sendiri</li>
 </ul>
 
-<h2>5. Penyimpanan dan keamanan</h2>
-<p>Token akses API disimpan terenkripsi di server kami dan tidak pernah ditulis ke kode yang bisa diakses publik. Akses ke sistem internal dibatasi hanya untuk administrator Nagabook.</p>
-<p>File produk disimpan di Google Drive. Tautan unduhan bersifat pribadi dan hanya diberikan kepada pembeli yang sah.</p>
-
-<h2>6. Berbagi data</h2>
-<p>Kami hanya membagikan data kepada pihak ketiga dalam kondisi berikut:</p>
+<h2>3. Data non-Google yang diproses</h2>
 <ul>
-  <li><strong>Penyedia pembayaran</strong> — untuk memproses transaksi Anda.</li>
-  <li><strong>Penyedia pengiriman email</strong> — untuk mengirim produk dan notifikasi.</li>
-  <li><strong>Kewajiban hukum</strong> — apabila diwajibkan oleh hukum Indonesia.</li>
+  <li><strong>Data pembeli:</strong> nama, alamat email, nomor WhatsApp bila diberikan, riwayat pembelian, dan tautan unduhan. Dipakai untuk mengirim produk yang dibeli dan memberi bantuan.</li>
+  <li><strong>Data konten Instagram:</strong> profil, media, komentar, dan statistik akun Instagram Nagabook sendiri, diakses melalui Meta Graph API untuk menerbitkan konten dan membaca performa akun sendiri.</li>
+</ul>
+<p>Kami tidak menyimpan nomor kartu atau data pembayaran. Pembayaran diproses oleh penyedia pembayaran pihak ketiga.</p>
+
+<h2>4. Bagaimana data digunakan</h2>
+<ul>
+  <li>Mengirim produk digital yang telah dibeli pelanggan</li>
+  <li>Menyusun laporan penjualan internal</li>
+  <li>Menerbitkan konten edukasi di akun media sosial Nagabook</li>
+  <li>Memberi bantuan kepada pelanggan</li>
+  <li>Memenuhi kewajiban hukum yang berlaku di Indonesia</li>
+</ul>
+<p>Data Google <strong>tidak</strong> digunakan untuk iklan bertarget, tidak dijual, dan tidak dipakai untuk melatih model kecerdasan buatan pihak ketiga.</p>
+
+<h2>5. Dasar hukum dan Limited Use</h2>
+<p>Penggunaan data yang diperoleh dari Google API oleh Nagabook mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, termasuk persyaratan <strong>Limited Use</strong>. Data Google hanya dipakai untuk menyediakan fungsi yang terlihat oleh pemilik akun, tidak untuk iklan, dan tidak dijual kepada pihak ketiga.</p>
+
+<h2>6. Cara data dilindungi</h2>
+<ul>
+  <li>Token akses API disimpan terenkripsi di server Nagabook dan tidak pernah ditulis ke kode yang dapat diakses publik.</li>
+  <li>Seluruh komunikasi dengan Google API dan Meta API menggunakan HTTPS/TLS.</li>
+  <li>Akses ke sistem internal dibatasi hanya untuk administrator Nagabook dengan autentikasi.</li>
+  <li>Tautan unduhan produk bersifat pribadi dan hanya diberikan kepada pembeli yang sah.</li>
+  <li>Akses sistem dicatat dalam log untuk mendeteksi penyalahgunaan.</li>
 </ul>
 
-<h2>7. Hak Anda</h2>
-<p>Anda berhak meminta salinan data Anda, meminta koreksi, atau meminta penghapusan data dengan menghubungi <a href="mailto:admin@nagabook.store">admin@nagabook.store</a>. Kami akan menanggapi dalam 7 hari kerja.</p>
+<h2>7. Berbagi data dengan pihak ketiga</h2>
+<p>Kami tidak menjual data. Kami hanya membagikan data dalam kondisi berikut:</p>
+<ul>
+  <li><strong>Penyedia pembayaran</strong> — untuk memproses transaksi pembelian.</li>
+  <li><strong>Penyedia pengiriman email</strong> — untuk mengirim produk dan notifikasi pesanan.</li>
+  <li><strong>Kewajiban hukum</strong> — apabila diwajibkan oleh peraturan perundang-undangan atau putusan pengadilan di Indonesia.</li>
+</ul>
 
-<h2>8. Cookie dan analitik</h2>
-<p>Situs nagabook.store memakai cookie untuk menjaga sesi login dan mengukur performa halaman. Kami tidak memakai cookie untuk menampilkan iklan pihak ketiga.</p>
+<h2>8. Retensi data</h2>
+<ul>
+  <li><strong>Data pembeli</strong> (nama, email, riwayat pembelian) disimpan selama 5 tahun sejak transaksi terakhir, untuk keperluan administrasi dan kewajiban pajak.</li>
+  <li><strong>File produk</strong> disimpan di Google Drive selama produk tersebut masih dijual.</li>
+  <li><strong>Token akses API</strong> disimpan selama integrasi masih aktif dan dihapus ketika integrasi dihentikan.</li>
+  <li><strong>Log sistem</strong> disimpan maksimal 90 hari, lalu dihapus otomatis.</li>
+  <li>Setelah masa retensi berakhir, data dihapus atau dimusnahkan secara permanen.</li>
+</ul>
 
-<h2>9. Perubahan kebijakan</h2>
-<p>Apabila kebijakan ini berubah, kami akan memperbarui tanggal di bagian atas halaman ini. Perubahan besar akan kami beritahukan melalui email atau pengumuman di situs.</p>
+<h2>9. Penghapusan data dan hak Anda</h2>
+<p>Anda berhak meminta salinan, koreksi, atau penghapusan data pribadi Anda. Caranya:</p>
+<ul>
+  <li>Kirim email ke <a href="mailto:admin@nagabook.store">admin@nagabook.store</a> dengan subjek <em>Permintaan Data</em>.</li>
+  <li>Kami akan memverifikasi identitas Anda lalu menanggapi dalam 7 hari kerja.</li>
+  <li>Penghapusan data dilakukan paling lambat 30 hari setelah permintaan diverifikasi.</li>
+</ul>
+<p>Untuk mencabut akses aplikasi Nagabook ke akun Google Anda, buka <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a> lalu hapus akses Nagabook. Pencabutan akses langsung menghentikan seluruh pengambilan data baru.</p>
 
-<h2>10. Penggunaan Terbatas Google API</h2>
-<p>Penggunaan data yang kami terima dari Google API mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, termasuk persyaratan Limited Use. Data Google hanya dipakai untuk menyediakan fungsi yang terlihat oleh pengguna, tidak untuk iklan, dan tidak dijual ke pihak ketiga.</p>
+<h2>10. Cookie dan analitik</h2>
+<p>Situs nagabook.store memakai cookie untuk menjaga sesi dan mengukur performa halaman. Kami tidak memakai cookie untuk menampilkan iklan pihak ketiga.</p>
+
+<h2>11. Anak di bawah umur</h2>
+<p>Layanan Nagabook tidak ditujukan untuk anak di bawah 18 tahun. Kami tidak dengan sengaja mengumpulkan data anak di bawah umur.</p>
+
+<h2>12. Perubahan kebijakan</h2>
+<p>Apabila kebijakan ini berubah, tanggal di bagian atas halaman akan diperbarui. Perubahan besar akan diberitahukan melalui email atau pengumuman di situs.</p>
+
+<h2>13. Kontak</h2>
+<p>Nagabook · <a href="mailto:admin@nagabook.store">admin@nagabook.store</a></p>
 
 <footer>
-  <p>Nagabook · <a href="mailto:admin@nagabook.store">admin@nagabook.store</a> · <a href="https://nagabook.store/privacy">Ketentuan Layanan</a></p>
+  <p>© 2026 Nagabook · <a href="/nagabook-legal/app.html">Tentang Aplikasi</a> · <a href="/nagabook-legal/terms.html">Ketentuan Layanan</a></p>
 </footer>
+
 </div>
 </body>
 </html>
